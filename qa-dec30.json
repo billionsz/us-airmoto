@@ -1,0 +1,27 @@
+{
+  "file": "/workspace/billionsz-batch-3/sites/us-airmoto/index.html",
+  "title": "Airmoto® | USA Website",
+  "wordCount": 2147,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 0,
+  "missingFullStop": [],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 4.02,
+  "maxOverlapSibling": "airmoto",
+  "identicalSents": 4,
+  "identicalSamples": [
+    "airmoto: how to use airmoto in 3 simple steps",
+    "airmoto: what happens after i click the airmoto buy now button",
+    "airmoto: airmoto is a trademark of its owner"
+  ]
+}
