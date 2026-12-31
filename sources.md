@@ -12,3 +12,7 @@
   2. GearPuff 4-Week Review — https://gearpuff.com/reviews/airmoto-review
   3. Reddit User Reviews — https://www.reddit.com/r/CoolNewGadgets/comments/1hptr2f/what_are_reddit_users_reviews_of_the_airmoto/
   4. Airmoto Official Site — https://getairmoto.com/
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://getairmoto.com/pages/reviews
